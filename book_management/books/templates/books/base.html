@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Management</title>
+</head>
+<body>
+    <h1>Book Management System</h1>
+    <a href="{% url 'book_list' %}">Home</a> |
+    <a href="{% url 'book_create' %}">Add Book</a>
+    <hr>
+    {% block content %}
+    {% endblock %}
+</body>
+</html>
